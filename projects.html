@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Our Projects | SK Smart AI Technologies</title>
-    <meta name="description" content="Explore the Spice Garden Restaurant Website project designed by SK Smart AI Technologies.">
+    <meta name="description" content="Explore website design and development projects by SK Smart AI Technologies.">
 
     <style>
         * {
@@ -112,8 +113,9 @@
 
         .projects-grid {
             display: grid;
-            grid-template-columns: minmax(0, 760px);
-            justify-content: center;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 28px;
+            align-items: stretch;
         }
 
         .project-card {
@@ -130,7 +132,7 @@
         }
 
         .project-card img {
-            height: 350px;
+            height: 250px;
         }
 
         .project-content {
@@ -145,7 +147,7 @@
         }
 
         .project-content h2 {
-            font-size: 29px;
+            font-size: 24px;
             margin: 12px 0;
         }
 
@@ -450,6 +452,8 @@
             box-shadow: 0 4px 15px rgba(0,0,0,.4);
         }
 
+        /* RESPONSIVE DESIGN */
+
         @media (max-width: 768px) {
             header {
                 flex-direction: column;
@@ -530,7 +534,7 @@
         </nav>
     </header>
 
-    <!-- PROJECT LIST: SPICE GARDEN ONLY -->
+    <!-- PROJECT LIST -->
     <section class="projects-section" id="projectsList">
         <div class="container">
 
@@ -542,6 +546,7 @@
 
             <div class="projects-grid">
 
+                <!-- PROJECT 1: SPICE GARDEN -->
                 <div class="project-card">
 
                     <img src="images/restaurant-interior.jpg"
@@ -573,6 +578,81 @@
                         <button class="primary-btn" onclick="openProject()">
                             View Project →
                         </button>
+
+                    </div>
+                </div>
+
+                <!-- PROJECT 2: THE GRAND CHOLA -->
+                <div class="project-card">
+
+                    <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=1100&q=85"
+                         alt="The Grand Chola restaurant website">
+
+                    <div class="project-content">
+
+                        <span class="project-category">
+                            Restaurant Website
+                        </span>
+
+                        <h2>The Grand Chola</h2>
+
+                        <p>
+                            A restaurant website concept presenting food
+                            collections, restaurant highlights and an
+                            attractive dining experience through a
+                            responsive design.
+                        </p>
+
+                        <div class="tags">
+                            <span>Website Design</span>
+                            <span>Responsive Design</span>
+                            <span>Restaurant Website</span>
+                            <span>HTML & CSS</span>
+                        </div>
+
+                        <a class="primary-btn"
+                           href="https://thegrandchola.netlify.app/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            View Project →
+                        </a>
+
+                    </div>
+                </div>
+
+                <!-- PROJECT 3: NAMMA OORU HOTEL -->
+                <div class="project-card">
+
+                    <img src="https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=1000&q=88"
+                         alt="Namma Ooru Hotel website">
+
+                    <div class="project-content">
+
+                        <span class="project-category">
+                            Hotel & Restaurant Website
+                        </span>
+
+                        <h2>Namma Ooru Hotel</h2>
+
+                        <p>
+                            A hotel and restaurant website concept featuring
+                            South Indian food, menu highlights, food
+                            photography and a responsive layout for visitors.
+                        </p>
+
+                        <div class="tags">
+                            <span>Website Design</span>
+                            <span>Responsive Design</span>
+                            <span>Hotel Website</span>
+                            <span>HTML & CSS</span>
+                        </div>
+
+                        <a class="primary-btn"
+                           href="https://nammaooruhotel.netlify.app/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            View Project →
+                        </a>
 
                     </div>
                 </div>
@@ -947,7 +1027,7 @@
     <!-- JAVASCRIPT -->
     <script>
 
-        // OPEN PROJECT DETAILS
+        // OPEN SPICE GARDEN PROJECT DETAILS
 
         function openProject() {
             document.getElementById("projectsList").style.display = "none";
@@ -990,7 +1070,6 @@
                 "?text=" + encodeURIComponent(message);
 
             window.open(whatsappURL, "_blank");
-
         }
 
         // IMAGE LIGHTBOX
